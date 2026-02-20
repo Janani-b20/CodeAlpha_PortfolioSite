@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Janani B — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">JB<span class="dot">.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#skills"   class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact"  class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Janani B<span class="dot">.</span></h1>
+      <p class="hero-tagline">Aspiring Frontend Developer<br><span class="accent">CSE Student at Anna University</span></p>
+      <div class="hero-stats">
+        <div class="hstat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Tasks Done</span></div>
+        <div class="hstat"><span class="stat-num" data-count="2">0</span><span class="stat-label">Internships</span></div>
+        <div class="hstat"><span class="stat-num" data-count="1">0</span><span class="stat-label">Projects Live</span></div>
+      </div>
+      <div class="hero-tags">
+        <span class="htag">HTML</span>
+        <span class="htag">CSS</span>
+        <span class="htag">JavaScript</span>
+        <span class="htag">Web Dev</span>
+        <span class="htag">AI Enthusiast</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+      <p>Scroll</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm <strong>Janani B</strong>, a Computer Science Engineering student at Anna University, passionate about web development and AI. Currently doing internships and courses to build real-world skills.</p>
+          <p>I'm currently a <strong>Frontend Developer Intern at CodeAlpha</strong>, where I've built projects like an Image Gallery, a Calculator, and this Portfolio. I'm always eager to learn new technologies and take on challenging projects.</p>
+          <div class="detail-rows">
+            <div class="detail-row"><span class="dlabel">📍 Location</span><span>Thiruvallur, Tamil Nadu</span></div>
+            <div class="detail-row"><span class="dlabel">🎓 Education</span><span>B.E. CSE — Anna University (2024–Present)</span></div>
+            <div class="detail-row"><span class="dlabel">💼 Currently</span><span>Frontend Dev Intern @ CodeAlpha</span></div>
+            <div class="detail-row"><span class="dlabel">📧 Email</span><span>jananib2042006@gmail.com</span></div>
+            <div class="detail-row"><span class="dlabel">📞 Phone</span><span>8610980678</span></div>
+            <div class="detail-row"><span class="dlabel">🗣 Languages</span><span>Tamil, English, Telugu</span></div>
+          </div>
+          <div class="about-actions">
+            <a href="Janani_B_Resume.pdf" download class="btn btn-primary">Download Resume ↓</a>
+            <a href="https://www.linkedin.com/in/janani-b-1471b1382" target="_blank" class="btn btn-outline">LinkedIn ↗</a>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="acard-inner">
+            <div class="acard-avatar">JB</div>
+            <h3>Janani B</h3>
+            <p>Frontend Developer</p>
+            <div class="acard-badges">
+              <span>CSE Student</span>
+              <span>Web Dev</span>
+              <span>AI Enthusiast</span>
+            </div>
+            <div class="acard-courses">
+              <p class="courses-title">Courses</p>
+              <span>DBMS</span>
+              <span>Data Analytics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Frontend</h3>
+          <div class="skill-item">
+            <div class="skill-top"><span>HTML5</span><span>85%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-top"><span>CSS3</span><span>80%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-top"><span>JavaScript</span><span>70%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-top"><span>Responsive Design</span><span>75%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Tools & Others</h3>
+          <div class="skill-item">
+            <div class="skill-top"><span>GitHub</span><span>70%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-top"><span>DBMS</span><span>65%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="65"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-top"><span>Data Analytics</span><span>60%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="60"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-top"><span>MS Office Suite</span><span>80%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="tools-row">
+        <div class="tool-card">HTML5</div>
+        <div class="tool-card">CSS3</div>
+        <div class="tool-card">JavaScript</div>
+        <div class="tool-card">GitHub</div>
+        <div class="tool-card">DBMS</div>
+        <div class="tool-card">Data Analytics</div>
+        <div class="tool-card">MS Word</div>
+        <div class="tool-card">MS Excel</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <!-- IBM Project -->
+      <div class="project-card featured">
+        <div class="proj-badge">Featured ★</div>
+        <div class="proj-top">
+          <div>
+            <h3 class="proj-title">Calm Zone Tracker</h3>
+            <p class="proj-sub">IBM Project</p>
+          </div>
+          <div class="proj-links">
+            <a href="https://calm-zone-tracker.lovable.app" target="_blank" class="clink">Live ↗</a>
+            <a href="https://github.com/Janani-b20/calm-zone-tracker" target="_blank" class="clink muted">GitHub ↗</a>
+          </div>
+        </div>
+        <p class="proj-desc">A mental wellness tracking web app built as part of the IBM project. Calm Zone Tracker helps users monitor their emotional well-being, track calm moments, and build healthy mental habits through an intuitive interface.</p>
+        <div class="proj-tags">
+          <span>Web App</span><span>IBM</span><span>Mental Wellness</span><span>JavaScript</span>
+        </div>
+      </div>
+
+      <!-- CodeAlpha Task 1 -->
+      <div class="project-card">
+        <div class="proj-top">
+          <div>
+            <h3 class="proj-title">Image Gallery</h3>
+            <p class="proj-sub">CodeAlpha — Task 1</p>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/Janani-b20" target="_blank" class="clink muted">GitHub ↗</a>
+          </div>
+        </div>
+        <p class="proj-desc">A responsive image gallery built with HTML, CSS and JavaScript. Features smooth lightbox navigation, hover effects, next/previous controls and animated transitions for an engaging visual experience.</p>
+        <div class="proj-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span>
+        </div>
+      </div>
+
+      <!-- CodeAlpha Task 2 -->
+      <div class="project-card">
+        <div class="proj-top">
+          <div>
+            <h3 class="proj-title">Calculator</h3>
+            <p class="proj-sub">CodeAlpha — Task 2</p>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/Janani-b20" target="_blank" class="clink muted">GitHub ↗</a>
+          </div>
+        </div>
+        <p class="proj-desc">A fully functional calculator supporting all arithmetic operations (+, −, ×, ÷) built with HTML, CSS and JavaScript. Includes keyboard support, clear functionality and real-time result display.</p>
+        <div class="proj-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Keyboard Support</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Say Hello</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">I'm open to internship opportunities, collaborations, and learning experiences. Feel free to reach out!</p>
+          <div class="cinfo-items">
+            <div class="cinfo-item">
+              <span class="cicon">📧</span>
+              <div>
+                <p class="ci-label">Email</p>
+                <a href="mailto:jananib2042006@gmail.com">jananib2042006@gmail.com</a>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <span class="cicon">📞</span>
+              <div>
+                <p class="ci-label">Phone</p>
+                <a href="tel:8610980678">8610980678</a>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <span class="cicon">💼</span>
+              <div>
+                <p class="ci-label">LinkedIn</p>
+                <a href="https://www.linkedin.com/in/janani-b-1471b1382" target="_blank">janani-b-1471b1382</a>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <span class="cicon">🐙</span>
+              <div>
+                <p class="ci-label">GitHub</p>
+                <a href="https://github.com/Janani-b20" target="_blank">Janani-b20</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div id="formSuccess" class="form-success">✅ Message sent successfully!</div>
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" placeholder="Enter your name" />
+          </div>
+          <div class="form-group">
+            <label for="femail">Your Email</label>
+            <input type="email" id="femail" placeholder="Enter your email" />
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Write your message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <strong>Janani B</strong> · CodeAlpha Frontend Internship 2025</p>
+      <div class="footer-links">
+        <a href="https://github.com/Janani-b20" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/janani-b-1471b1382" target="_blank">LinkedIn</a>
+        <a href="mailto:jananib2042006@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
